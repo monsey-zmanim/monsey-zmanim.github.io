@@ -89,7 +89,7 @@ h1{margin:0;font-size:22px;text-align:center}
 <div id="leaveBox"></div>
 <div class="nav"><button id="pv">&larr;</button><button class="t" id="td">Today</button><button id="nx">&rarr;</button></div>
 <div id="out"><div class="err" style="color:#9fb0c7">Loading...</div></div>
-<div class="foot" id="mfoot">Minyanim: 18 Forshay / Ohr Chaim schedule from 18forshay.com/zmanim, as of Nov 25, 2026 (Winter 2026). Times they mark with * move with shkia and follow today's shkia here; plag minyanim follow today's plag. Check the screens at the shul for changes.</div>
+<div class="foot" id="mfoot">Minyanim: 18 Forshay / Ohr Chaim, copied from 18forshay.com/zmanim on Dec 31, 2026. Erev Shabbos and Shabbos minyanim are only in for Jan 1-2, 2027. Shul times can change with shkia, so check their page or screens.</div>
 <div class="foot">Times from Hebcal for Monsey, NY. Sof zman shema/tefillah per GRA unless labeled. Strict rounding: deadlines round down, starts round up (switch in Settings). Candle lighting 15 min before shkia. Tzeis 8.5&deg; on weeknights, 72 min after shkia on Motzei Shabbos and Yom Kippur. Check with your rav for your minhag.</div>
 </div>
 <script>
@@ -201,19 +201,50 @@ function tickCd(){
  box.innerHTML='<div class="cd"><div class="lbl">Next: '+nx[0]+(nx[2]?' ('+nx[2]+')':'')+tom+'</div><div class="big">'+hh+':'+pad(mm)+':'+pad(ss)+'</div><div class="det">at '+t(nx[1])+'</div></div>';
 }
 
-var MYD=[["S",375,"Tent א","",0,"Hodu"],["S",390,"Tent ג","",0,""],["S",405,"Tent ד","",0,""],["S",420,"Tent א","",0,""],["S",435,"Tent ב","",0,""],["S",450,"Tent ג","",0,""],["S",465,"Tent ד","",0,""],["S",480,"Tent א","",0,""],["S",495,"Tent ב","",0,""],["S",510,"Tent ג","",0,""],["S",525,"Tent ד","",0,""],["S",540,"Tent א","",0,""],["S",555,"Tent ב","",0,""],["S",570,"Tent ג","",0,"Sephardi"],["S",585,"Tent ד","",0,""],["S",600,"Tent א","",0,""],["S",615,"Tent ב","",0,""],["S",630,"Tent ג","",0,""],["S",645,"Tent ד","",0,""],["S",660,"Tent א","",0,""],["S",675,"Tent ב","",0,""],["S",690,"Tent ג","",0,""],["M",750,"18 Main","",0,""],["M",765,"18 Main","",0,""],["M",780,"18 Main","",0,""],["M",795,"18 Main","",0,""],["M",810,"18 Main","",0,""],["M",825,"18 Main","",0,""],["M",840,"18 Main","",0,""],["M",855,"18 Main","",0,""],["M",870,"18 Main","",0,""],["M",885,"18 Main","",0,""],["M",900,"18 Main","",0,""],["M",915,"18 Main","",0,""],["M",930,"18 Main","",0,""],["M",945,"18 Main","",0,""],["M",960,"Tent א","",0,""],["M",965,"Tent ב one","",0,""],["M",970,"Tent ב two","",0,""],["M",975,"Tent ג","",0,""],["M",980,"Tent ה","",0,""],["M",985,"Tent ד","",0,""],["M",990,"Tent א","",0,""],["M",995,"Tent ב one","",0,""],["M",1000,"Tent ב two","",0,""],["M",1005,"Tent ג","",0,""],["M",1010,"Tent ה","",0,""],["M",1015,"Tent ד","",0,""],["M",1020,"Tent א","",0,""],["M",1025,"Tent ב one","",0,""],["M",1030,"Tent ב two","",0,""],["M",1035,"Tent ג","",0,""],["M",1040,"Tent ה","",0,""],["M",1045,"Tent ד","",0,""],["M",1050,"Tent א","s",0,""],["M",1055,"Tent ב one","s",0,""],["M",1060,"Tent ב two","s",0,""],["M",1065,"Tent ג","s",0,""],["M",1070,"Tent ה","s",0,""],["M",1075,"Tent ד","s",0,""],["MM",980,"Tent ה","s",0,""],["MM",985,"Tent ד","s",0,""],["MM",990,"Tent א","s",0,""],["MM",995,"Tent ב one","s",0,""],["MM",1000,"Tent ב two","s",0,""],["MM",1005,"Tent ג","s",0,""],["MM",1010,"Tent ה","",0,""],["MM",1015,"Tent ד","",0,""],["MM",1020,"Tent א","",0,""],["MM",1025,"Tent ב one","",0,""],["MM",1030,"Tent ב two","",0,""],["MM",1035,"Tent ג","",0,""],["MM",1040,"Tent ה","",0,""],["MM",1045,"Tent ד","",0,""],["MM",1050,"Tent א","",0,""],["MM",1055,"Tent ב one","",0,""],["MM",1060,"Tent ב two","",0,""],["MM",1065,"Tent ג","",0,""],["A",990,"Tent ה","s",0,""],["A",995,"Tent ד","s",0,""],["A",1000,"Tent א","s",0,""],["A",1005,"Tent ב one","s",0,""],["A",1010,"Tent ב two","s",0,""],["A",1015,"Tent ג","s",0,""],["A",1020,"Tent ה","",0,""],["A",1025,"Tent ד","",0,""],["A",1030,"Tent א","",0,""],["A",1035,"Tent ב one","",0,""],["A",1040,"Tent ב two","",0,""],["A",1045,"Tent ג","",0,""],["A",1050,"Tent ה","",0,""],["A",1055,"Tent ד","",0,""],["A",1060,"Tent א","",0,""],["A",1065,"Tent ב one","",0,""],["A",1070,"Tent ב two","",0,""],["A",1075,"Tent ג","",0,""],["A",1080,"Tent א","",0,""],["A",1090,"Tent ב one","",0,""],["A",1100,"Tent א","",0,""],["A",1110,"Tent ב one","",0,""],["A",1120,"Tent א","",0,""],["A",1130,"Tent ב one","",0,""],["A",1140,"Tent א","",0,""],["A",1150,"Tent ב two","",0,""],["A",1160,"Tent א","",0,""],["A",1170,"Tent ב one","",0,""],["A",1180,"Tent א","",0,""],["A",1190,"Tent ב one","",0,""],["A",1200,"Tent א","",0,""],["A",1210,"Tent ב one","",0,""],["A",1220,"Tent א","",0,""],["A",1230,"Tent ב one","",0,""],["A",1240,"Tent א","",0,""],["A",1250,"Tent ב one","",0,""],["A",1260,"Tent א","",0,""],["A",1270,"Tent ב one","",0,""],["A",1280,"Tent א","",0,""],["A",1290,"Tent ב one","",0,""],["A",1300,"Tent א","",0,""],["A",1305,"18 Main","",0,""],["A",1310,"Tent ב one","",0,""],["A",1320,"Tent א","",0,""],["A",1330,"Tent ב one","",0,""],["A",1340,"Tent א","",0,""],["A",1350,"Tent ב one","",0,""],["A",1360,"Tent א","",0,""],["A",1370,"Tent ב one","",0,""],["A",1380,"18 Main","",0,""],["A",1395,"18 Main","",0,""],["A",1410,"18 Main","",0,""],["A",1425,"18 Main","",0,""],["A",1440,"18 Main","",0,""],["A",1455,"18 Main","",0,""],["A",1470,"18 Main","",0,""],["A",1485,"18 Main","",0,""],["A",1500,"18 Main","",0,""],["A",1515,"18 Main","",0,""],["A",1530,"18 Main","",0,""],["A",1545,"18 Main","",0,""],["A",1560,"18 Main","",0,""],["A",1590,"18 Main","",0,""],["A",1620,"18 Main","",0,""],["MM",0,"Tent א","p",-12,""],["A",0,"Tent א","p",0,""]];
+/* 18 Forshay schedule, copied from 18forshay.com/zmanim on Thu Dec 31 2026. */
+var R={A:"Ohel Alef",B:"Ohel Beis",G:"Ohel Gimmel",D:"Ohel Daled",H:"Ohel Hei",V:"Ohel Vav",Z:"Ohel Zayin"};
+function hhmm(str){return str.split(" ").map(function(x){var p=x.split(/[:\/]/);return [(+p[0])*60+(+p[1]),R[p[2]]]})}
+var WK={
+ S:hhmm("6:15/H 6:30/G 6:45/B 7:00/H 7:15/A 7:30/G 7:45/B 8:00/H 8:15/A 8:30/V 8:45/B 9:00/H 9:15/A 9:30/V 9:45/B 10:00/H 10:15/A 10:30/V 10:45/B 11:00/H 11:15/A 11:30/V"),
+ M:hhmm("12:45/A 13:00/A 13:15/A 13:30/A 13:45/A 14:00/A 14:15/A 14:30/A 14:45/A 15:00/A 15:15/A 15:45/A 16:00/A 16:05/B 16:10/G 16:15/D 16:20/H"),
+ MM:hhmm("16:30/A 16:35/B 16:40/G 16:45/D 16:50/H 16:55/Z 17:00/A 17:05/B 17:10/G 17:15/D 17:20/H 17:25/Z 17:30/A"),
+ A:hhmm("18:00/A 18:10/B 18:20/A 18:30/B 18:40/A 18:50/B 19:00/A 19:10/B 19:20/A 19:30/B 19:40/A 19:50/B 20:00/A 20:10/B 20:20/A 20:30/B 20:40/A 20:50/B 21:00/A 21:10/B 21:20/A 21:30/B 21:40/A 21:50/B 22:00/A 22:10/B 22:20/A 22:30/B 22:40/A 22:50/B 23:00/A 23:15/A 23:30/A 23:45/A")
+};
+var LATE=hhmm("0:00/A 0:15/A 0:30/A 0:45/A 1:00/A 1:15/A 1:30/A 1:45/A 2:00/A 2:30/A 3:00/A");
+/* Erev Shabbos and Shabbos times change weekly, so they are dated. Undated weeks show none. */
+var SHAB={
+ "2027-01-01":{M:hhmm("12:45/A 13:00/A 13:15/A 13:30/A 13:45/A 14:00/A 14:15/A 14:30/A 14:45/A 15:00/A"),
+  MM:hhmm("16:25/B 16:30/V")},
+ "2027-01-02":{S:hhmm("6:44/Z 8:00/A 9:15/V 10:00/B 10:30/A"),M:hhmm("16:20/V"),
+  A:hhmm("17:19/V 17:29/H 18:00/A 18:15/A 18:30/A 18:45/A 19:00/A 19:15/A 19:30/A 19:45/A 20:00/A 20:15/A 20:30/A 20:45/A 21:00/A")}
+};
 var CATN={S:"Shacharis",M:"Mincha",MM:"Mincha + Maariv",A:"Maariv"};
 function minyanList(z,d){
- var L=[],ss=new Date(adj(z.sunset,"d")).getTime(),pl=new Date(adj(z.plagHaMincha,"d")).getTime(),nz=new Date(adj(z.sunrise,"u")).getTime();
- var shk=ss-nyDate(d,16,30).getTime();
- L.push({at:nz-20*60000,cat:"S",loc:"20 Forshay Upstairs",note:"Vasikin"});
- L.push({at:nz-20*60000,cat:"S",loc:"18 Main (Sephardi)",note:"Vasikin"});
- MYD.forEach(function(e){
-  var at;
-  if(e[3]==="p")at=pl+e[4]*60000;
-  else{var m=e[1],base=nyDate(d,Math.floor(m/60)%24,m%60).getTime();if(m>=1440)base+=864e5;at=base+(e[3]==="s"?shk:0)}
-  L.push({at:at,cat:e[0],loc:e[2],note:e[5]});
- });
+ var L=[],dow=new Date(d+"T12:00:00Z").getUTCDay(),min=6e4;
+ var ss=new Date(adj(z.sunset,"d")).getTime(),pl=new Date(adj(z.plagHaMincha,"d")).getTime(),ch=new Date(adj(z.chatzot,"d")).getTime();
+ var nz=new Date(z.sunrise).getTime();
+ function at(m){return nyDate(d,Math.floor(m/60),m%60).getTime()}
+ function put(t,cat,loc,note){L.push({at:t,cat:cat,loc:loc,note:note||""})}
+ function fixed(set,cat){(set||[]).forEach(function(e){var n="";if(cat==="S"&&e[0]===570&&dow!==6)n="Sephardi";if(cat==="MM"&&dow===5&&e[0]===985)n="Chabad, with Kabbalas Shabbos";if(cat==="MM"&&dow===5&&e[0]===990)n="with Kabbalas Shabbos";put(at(e[0]),cat,e[1],n)})}
+ /* after-midnight Maariv from the night before (not after Friday night or Motzei Shabbos) */
+ if(dow!==6&&dow!==0)fixed(LATE,"A");
+ if(dow===6){var sh=SHAB[d];if(sh){fixed(sh.S,"S");fixed(sh.M,"M");fixed(sh.A,"A")}}
+ else{
+  /* Vasikin: about 30 minutes before netz */
+  var v=Math.floor((nz-30*min)/(5*min))*5*min;
+  put(v,"S",R.V+" (Sephardi)","Vasikin");put(v,"S",R.D+" (Ashkenazi)","Vasikin");
+  fixed(WK.S,"S");
+  if(dow===5){var f=SHAB[d];if(f){put(at(750),"M",R.V,"Mincha Gedolah");fixed(f.M,"M");fixed(f.MM,"MM")}}
+  else{
+   put(ch+30*min,"M",R.V,"Mincha Gedolah");
+   fixed(WK.M,"M");
+   put(pl-11*min,"MM",R.V,"Plag");put(ss-12*min,"MM",R.V,"Shkiah");
+   fixed(WK.MM,"MM");
+   put(ss+60*min,"MM",R.V,"Maariv 60");
+   fixed(WK.A,"A");
+   LATE.forEach(function(e){put(at(e[0])+864e5,"A",e[1])});
+  }
+ }
  L.sort(function(a,b){return a.at-b.at});
  return L;
 }
@@ -264,7 +295,7 @@ function renderMinyan(){
  function nt(x){return x.note?" ("+esc(x.note)+")":""}
  function f(x){return '<span class="tn">'+hm(new Date(x.at))+'</span> &middot; '+mapA(x.sref,'<span class="tn">'+esc(x.shul)+'</span> <span class="tn">('+esc(x.loc)+')</span>')+nt(x)}
  var first=n[0],rest=n.slice(1,2).map(f).join(" &middot; ");
- host.innerHTML='<b>Next minyan'+(first.tom?" tomorrow":"")+':</b> '+CATN[first.cat]+' &middot; '+f(first)+(first.note==="Vasikin"?'<small>Brochos 30 min / Hodu 20 min before netz</small>':'')+(rest?'<small>then '+rest+'</small>':'');
+ host.innerHTML='<b>Next minyan'+(first.tom?" tomorrow":"")+':</b> '+CATN[first.cat]+' &middot; '+f(first)+(first.note==="Vasikin"?'<small>Vasikin</small>':'')+(rest?'<small>then '+rest+'</small>':'');
 }
 function multi(){return SHULS.length>1}
 function load(){
